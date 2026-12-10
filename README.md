@@ -93,12 +93,5 @@ A webhook notifies Jenkins on every push to `main`, so a commit is enough to pro
 - Add image tagging by commit SHA and a basic vulnerability scan (e.g. Trivy)
 - Terraform remote state and separate dev/prod workspaces
 - HTTPS with a domain and Let's Encrypt
- 
-## 📸 Screenshots
- 
-_Add proof of each task here (Ansible run, `terraform apply`, Compose services, Jenkins build, webhook delivery, live site)._
- 
----
- 
-**Docker Hub:** `harshitr007/devops-site`
+
  

@@ -1,4 +1,4 @@
-# 🚀 Commit to Container: A Hands-On DevOps Pipeline
+# 🚀 Automating Deployments on Azure: Terraform, Ansible, Docker Compose & Jenkins
  
 > One static site, six ways to ship it: configuration management, infrastructure as code, containers, and CI/CD, all running on a cloud VM.
  
